@@ -1,0 +1,4 @@
+spec:
+  authorities:
+    - key:
+        kms: https://github.com/web-flow.gpg
